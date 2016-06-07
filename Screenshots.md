@@ -1,4 +1,3 @@
-## Screenshots
 ### Teachers View
 ![Teachers' View_hidden](https://cloud.githubusercontent.com/assets/18289780/14320600/fa2933aa-fc15-11e5-9e91-5129e7f37f4f.png)</br>
 
