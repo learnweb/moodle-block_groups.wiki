@@ -1,4 +1,3 @@
-A Moodle block to display groups and groupings to users.
 ## Description
 This plugin belongs to the learning management system Moodle. It displays groups to teachers and students.
 
